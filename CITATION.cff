@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+type: software
+title: "GPU-Accelerated Non-dominated Sorting Algorithms"
+abstract: "High-performance CUDA implementations of non-dominated sorting algorithms for multi-objective optimization, including HMP-NDSort and ITP-NDSort."
+authors:
+  - family-names: "Li"
+    given-names: "Hao"
+    email: "lh_cse@163.com"
+  - family-names: "Wu"
+    given-names: "Zhihong"
+repository-code: "https://github.com/LiHao-MS/graduation"
+license: MIT
+keywords:
+  - non-dominated sorting
+  - CUDA
+  - GPU acceleration
+  - multi-objective optimization
+  - evolutionary computation
+  - PyTorch

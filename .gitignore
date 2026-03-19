@@ -1,0 +1,90 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyTorch/CUDA
+*.o
+*.obj
+*.cu.o
+*.cuh.o
+*.cpp.o
+*.pyd
+*.pdb
+
+# CUDA build artifacts
+*.cudafe1.*
+*.fatbin*
+*.ptx
+*.sass
+*.cubin
+*.cpp1.ii
+*.cpp2.i
+*.cpp3.i
+*.cpp4.ii
+*.cudafe2.*
+*.hash
+*.module_id
+*.reg.c
+*.sm_*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Benchmark results and data
+data/
+*.json
+results/
+*.log
+
+# Figures (generated)
+*.svg
+*.png
+*.pdf
+
+# Documentation build
+docs/_build/
+site/
+
+# Environment
+.env
+.venv
+env/
+venv/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile.cmake

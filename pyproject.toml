@@ -1,0 +1,85 @@
+[build-system]
+requires = ["setuptools>=61.0", "torch>=2.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ndsort-cuda"
+version = "1.1.0"
+description = "High-performance GPU-accelerated Non-dominated Sorting for Multi-Objective Optimization"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Hao Li", email = "lh_cse@163.com"},
+    {name = "Zhihong Wu"},
+]
+maintainers = [
+    {name = "Hao Li", email = "lh_cse@163.com"},
+]
+keywords = [
+    "non-dominated-sorting",
+    "cuda",
+    "gpu",
+    "multi-objective-optimization",
+    "evolutionary-algorithm",
+    "pytorch",
+    "pareto-optimization",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: C++",
+    "Programming Language :: CUDA",
+    "Operating System :: POSIX :: Linux",
+    "Environment :: GPU :: NVIDIA CUDA",
+]
+requires-python = ">=3.8"
+dependencies = [
+    "torch>=2.0.0",
+    "numpy>=1.20.0",
+]
+
+[project.optional-dependencies]
+benchmark = [
+    "evox>=1.0.0",
+    "pymoo>=0.6.0",
+    "pandas>=1.3.0",
+    "matplotlib>=3.4.0",
+    "seaborn>=0.11.0",
+]
+dev = [
+    "pytest>=7.0.0",
+    "black>=22.0.0",
+    "flake8>=4.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/LiHao-MS/graduation"
+Documentation = "https://github.com/LiHao-MS/graduation#readme"
+Repository = "https://github.com/LiHao-MS/graduation"
+Issues = "https://github.com/LiHao-MS/graduation/issues"
+
+[tool.setuptools]
+package-dir = {"" = "."}
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ndsort_cuda*"]
+
+[tool.black]
+line-length = 100
+target-version = ['py38', 'py39', 'py310', 'py311']
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
