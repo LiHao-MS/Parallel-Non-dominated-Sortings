@@ -62,7 +62,7 @@ setup(
     description="High-performance GPU-accelerated Non-dominated Sorting",
     long_description=open("README.md").read(),
     long_description_content_type="text/markdown",
-    url="https://github.com/LiHao-MS/graduation",
+    url="https://github.com/LiHao-MS/Parallel-Non-dominated-Sortings",
     packages=find_packages(),
     ext_modules=cuda_extensions,
     cmdclass={"build_ext": BuildExtension.with_options(use_ninja=True)},

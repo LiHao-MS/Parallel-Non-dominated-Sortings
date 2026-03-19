@@ -9,7 +9,7 @@ authors:
     email: "lh_cse@163.com"
   - family-names: "Wu"
     given-names: "Zhihong"
-repository-code: "https://github.com/LiHao-MS/graduation"
+repository-code: "https://github.com/LiHao-MS/Parallel-Non-dominated-Sortings"
 license: MIT
 keywords:
   - non-dominated sorting
@@ -18,3 +18,16 @@ keywords:
   - multi-objective optimization
   - evolutionary computation
   - PyTorch
+
+# Preferred citation for the thesis/theoretical contribution
+preferred-citation:
+  type: thesis
+  title: "Research on GPU-accelerated Large Population Multi-objective Evolutionary Algorithms"
+  authors:
+    - family-names: "Li"
+      given-names: "Hao"
+  year: 2025
+  thesis-type: "Master's Thesis"
+  institution:
+    name: "Southern University of Science and Technology"
+  url: "https://github.com/LiHao-MS/Parallel-Non-dominated-Sortings"

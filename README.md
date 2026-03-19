@@ -75,7 +75,7 @@ Different strategies for handling groups larger than 1024:
 ### Install from Source
 
 ```bash
-git clone https://github.com/LiHao-MS/graduation.git
+git clone https://github.com/LiHao-MS/Parallel-Non-dominated-Sortings.git
 cd graduation
 
 # Install with pip
@@ -223,18 +223,36 @@ See `benchmarks/` directory for detailed performance analysis.
 
 ## Citation
 
-If you use this code in your research, please cite:
+### Citing the Thesis
+
+If you want to cite the algorithms and methodology described in the thesis:
+
+```bibtex
+@mastersthesis{li2025thesis,
+  title={Research on GPU-accelerated Large Population Multi-objective Evolutionary Algorithms},
+  author={Li, Hao},
+  school={Southern University of Science and Technology},
+  year={2025},
+  address={Shenzhen, China},
+  type={Master's Thesis},
+  url={https://github.com/LiHao-MS/Parallel-Non-dominated-Sortings}
+}
+```
+
+### Citing the Software
+
+If you use this software in your research:
 
 ```bibtex
 @software{li2025gpu_ndsort,
   title={GPU-Accelerated Non-dominated Sorting Algorithms},
   author={Li, Hao and Wu, Zhihong},
   year={2025},
-  url={https://github.com/LiHao-MS/graduation}
+  url={https://github.com/LiHao-MS/Parallel-Non-dominated-Sortings}
 }
 ```
 
-Or use the CITATION.cff file in this repository.
+Or use the [CITATION.cff](CITATION.cff) file in this repository.
 
 ## License
 
@@ -314,7 +332,7 @@ This work was developed as part of a graduation thesis on GPU-accelerated multi-
 ### 源码安装
 
 ```bash
-git clone https://github.com/LiHao-MS/graduation.git
+git clone https://github.com/LiHao-MS/Parallel-Non-dominated-Sortings.git
 cd graduation
 
 pip install . --no-build-isolation
@@ -341,14 +359,32 @@ print(f"最大等级 (前沿面数): {ranks.max().item()}")
 
 ## 引用
 
-如果您在研究中使用了本代码，请引用:
+### 引用论文
+
+如果您想引用论文中描述的算法和方法:
+
+```bibtex
+@mastersthesis{li2025thesis,
+  title={GPU加速的大种群多目标演化算法研究},
+  author={李浩},
+  school={南方科技大学},
+  year={2025},
+  address={中国, 深圳},
+  type={硕士学位论文},
+  url={https://github.com/LiHao-MS/Parallel-Non-dominated-Sortings}
+}
+```
+
+### 引用软件
+
+如果您在研究中使用了本代码:
 
 ```bibtex
 @software{li2025gpu_ndsort,
   title={GPU-Accelerated Non-dominated Sorting Algorithms},
   author={Li, Hao and Wu, Zhihong},
   year={2025},
-  url={https://github.com/LiHao-MS/graduation}
+  url={https://github.com/LiHao-MS/Parallel-Non-dominated-Sortings}
 }
 ```
 
